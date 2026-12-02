@@ -1,0 +1,108 @@
+{
+  "checked": "2026-12-02",
+  "figures": [
+    {
+      "file": "e0.png",
+      "paper": "https://arxiv.org/abs/2511.21542",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2511.21542v3#S3.F2",
+      "download": "https://arxiv.org/html/2511.21542v3/overview.png",
+      "figure": "Figure 2",
+      "version": "2511.21542v3",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "tag.png",
+      "paper": "https://arxiv.org/abs/2603.24584",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2603.24584v1#S3.F2",
+      "download": "https://arxiv.org/html/2603.24584v1/pipeline_1.png",
+      "figure": "Figure 2",
+      "version": "2603.24584v1",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "rss.png",
+      "paper": "https://arxiv.org/abs/2601.04052",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2601.04052v2#S3.F2",
+      "download": "https://arxiv.org/html/2601.04052v2/main.png",
+      "figure": "Figure 2",
+      "version": "2601.04052v2",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "e05.png",
+      "paper": "https://arxiv.org/abs/2610.36011",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2610.36011v2#S3.F2",
+      "download": "https://arxiv.org/html/2610.36011v2/model_architecture_v32_MoG_formula_updated.png",
+      "figure": "Figure 2",
+      "version": "2610.36011v2",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "atomicvla.png",
+      "paper": "https://arxiv.org/abs/2603.07648",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2603.07648v1#S2.F2",
+      "download": "https://arxiv.org/html/2603.07648v1/pipeline.png",
+      "figure": "Figure 2",
+      "version": "2603.07648v1",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "atomicrl.png",
+      "paper": "https://arxiv.org/abs/2610.30097",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2610.30097v1#S2.F2",
+      "download": "https://arxiv.org/html/2610.30097v1/atomicrl-hybrid-final-v1.png",
+      "figure": "Figure 2",
+      "version": "2610.30097v1",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "radar.png",
+      "paper": "https://arxiv.org/abs/2602.10980",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2602.10980v1#S1.F2",
+      "download": "https://arxiv.org/html/2602.10980v1/intro.png",
+      "figure": "Figure 2",
+      "version": "2602.10980v1",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    },
+    {
+      "file": "disco.png",
+      "paper": "https://openaccess.thecvf.com/content/WACV2025/papers/Wen_DisCo_Discovering_Common_Affordance_from_Large_Models_for_Actionable_Part_WACV_2025_paper.pdf",
+      "publisher": "CVF",
+      "source": "https://openaccess.thecvf.com/content/WACV2025/papers/Wen_DisCo_Discovering_Common_Affordance_from_Large_Models_for_Actionable_Part_WACV_2025_paper.pdf#page=4",
+      "figure": "Figure 2",
+      "page": 4,
+      "method": "Figure region rendered from the official PDF; no generated or redrawn content."
+    },
+    {
+      "file": "scnafssr.png",
+      "paper": "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/papers/Qiu_SC-NAFSSR_Perceptual-Oriented_Stereo_Image_Super-Resolution_Using_Stereo_Consistency_Guided_NAFSSR_CVPRW_2023_paper.pdf",
+      "publisher": "CVF",
+      "source": "https://openaccess.thecvf.com/content/CVPR2023W/NTIRE/papers/Qiu_SC-NAFSSR_Perceptual-Oriented_Stereo_Image_Super-Resolution_Using_Stereo_Consistency_Guided_NAFSSR_CVPRW_2023_paper.pdf#page=3",
+      "figure": "Figure 2",
+      "page": 3,
+      "method": "Figure region rendered from the official PDF; no generated or redrawn content."
+    },
+    {
+      "file": "joyai-ra.png",
+      "paper": "https://arxiv.org/abs/2604.20100",
+      "publisher": "arXiv",
+      "source": "https://arxiv.org/html/2604.20100v1#S2.F1",
+      "download": "https://arxiv.org/html/2604.20100v1/final_teaser_v9.png",
+      "figure": "Figure 1",
+      "version": "2604.20100v1",
+      "method": "Original PNG downloaded unchanged from arXiv HTML."
+    }
+  ],
+  "notes": [
+    "CVF image extraction for DisCo and SC-NAFSSR was explicitly approved by the author.",
+    "No verified public GitHub repository was found for TAG, AtomicRL, or DisCo.",
+    "E0.5 uses the title and figure from arXiv v2; the author contribution description remains based on the supplied resume."
+  ]
+}
